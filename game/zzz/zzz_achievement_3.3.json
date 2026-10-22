@@ -1,0 +1,191 @@
+{
+  "name": "zzz_achievement_3.3",
+  "type": "data",
+  "depends": [
+    "zzz_achievement_3.2"
+  ],
+  "payload": {
+    "operations": [
+      {
+        "action": "update",
+        "table": "game_info",
+        "values": [
+          {
+            "target": {
+              "game_id": "ZZZ"
+            },
+            "game_version": "3.3"
+          }
+        ]
+      },
+      {
+        "action": "insert",
+        "table": "achievement",
+        "values": [
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 1004078,
+            "category": "代理人信赖",
+            "name": "留院观察！",
+            "description": "菲欧妮对绳匠的信赖达到4阶。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 1004079,
+            "category": "代理人信赖",
+            "name": "距离不再遥远",
+            "description": "赛维里安对绳匠的信赖达到4阶。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 1005039,
+            "category": "法厄同纪事",
+            "name": "夜的歌声捎去白昼",
+            "description": "完成法厄同纪事「重返天空的旅程」。",
+            "reward_level": 3,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2003031,
+            "category": "敌对目标",
+            "name": "破晓不应高于万物",
+            "description": "与[以太异体·特里薇亚]作战时，通过[招架支援]与[连携招架]将其从空中击落。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2006025,
+            "category": "迷宫诡域",
+            "name": "绳匠捕红大狗在后",
+            "description": "在被猎犬·乌利迪姆追击的过程中，击败逃跑的畸变骸蚁。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2006026,
+            "category": "迷宫诡域",
+            "name": "自家人打自家狗",
+            "description": "在穿戴配饰[狗头保命]的情况下，击退猎犬·乌利迪姆。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2006027,
+            "category": "迷宫诡域",
+            "name": "我的回合！融合！",
+            "description": "第一次通过3枚拟态单质合成一件贵重物品。",
+            "reward_level": 2,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2006028,
+            "category": "迷宫诡域",
+            "name": "古古怪怪可可爱爱",
+            "description": "获得贵重物品[古怪萝卜金摆件]。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 3003051,
+            "category": "勘域探境",
+            "name": "空港探索者",
+            "description": "对[宁息屿]的探索进度达到100%。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 3003052,
+            "category": "勘域探境",
+            "name": "撞衫",
+            "description": "驾驶「征服者」机甲与「征服者」战斗。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 3003053,
+            "category": "勘域探境",
+            "name": "惊吓缆车享受者",
+            "description": "在宁息屿，利用高架索道横跨大型运输架。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 3003054,
+            "category": "勘域探境",
+            "name": "最危险，最安全",
+            "description": "发现[宁息屿]的隐藏空间。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 3003055,
+            "category": "勘域探境",
+            "name": "「爬塔游戏」",
+            "description": "对[空域总控塔]的探索进度达到100%。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 3003056,
+            "category": "勘域探境",
+            "name": "闲杂人等请止步",
+            "description": "发现[空域总控塔]的所有隐藏空间。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 4001024,
+            "category": "绳匠业务",
+            "name": "科学战斗理论家",
+            "description": "查看20个代理人的攻略。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 4006032,
+            "category": "罗斯凯利法",
+            "name": "都市最聪明的人…之一",
+            "description": "在「跛脚乌鸦奇踪记」中，完成科洛和阿跛的全部委托。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 4006033,
+            "category": "罗斯凯利法",
+            "name": "龟速前进",
+            "description": "完成委托「生日礼物得要平时没的东西」。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 4006034,
+            "category": "罗斯凯利法",
+            "name": "《是！导演！》",
+            "description": "完成委托「《是！导演！》」。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          }
+        ]
+      }
+    ]
+  }
+}
