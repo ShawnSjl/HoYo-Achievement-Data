@@ -1,0 +1,416 @@
+{
+  "name": "sr_achievement_4.7",
+  "type": "data",
+  "depends": [
+    "sr_achievement_4.6"
+  ],
+  "payload": {
+    "operations": [
+      {
+        "action": "update",
+        "table": "game_info",
+        "values": [
+          {
+            "target": {
+              "game_id": "HSR"
+            },
+            "game_version": "4.7"
+          }
+        ]
+      },
+      {
+        "action": "insert",
+        "table": "achievement",
+        "values": [
+          {
+            "game_id": "HSR",
+            "achievement_id": 2032001,
+            "category": "通往群星的轨道",
+            "name": "敬献奥博洛斯的甜点",
+            "description": "味道不错…只是不够塞牙缝的。※登上阿哈的点星船",
+            "reward_level": 2,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 2032002,
+            "category": "通往群星的轨道",
+            "name": "垂钓群星之物",
+            "description": "给我一根钓竿，我能用它钓起「贪饕」。※为点星船搭起钓竿",
+            "reward_level": 2,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 2032003,
+            "category": "通往群星的轨道",
+            "name": "欢愉的海市蜃楼",
+            "description": "人生无法拥有幸福，只能拥有对幸福如海市蜃楼般的一瞥。※踏入「瞬息欢愉」",
+            "reward_level": 2,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 2032004,
+            "category": "通往群星的轨道",
+            "name": "树与海",
+            "description": "祂与祂，曾抵此处。※跟随阿哈见证属于阿基维利的一站",
+            "reward_level": 2,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 2032005,
+            "category": "通往群星的轨道",
+            "name": "暂时休刊",
+            "description": "因不可抗力，作者与故事人物均外出取材中…※返回二相乐园，与众人作别",
+            "reward_level": 2,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 2032006,
+            "category": "通往群星的轨道",
+            "name": "那片黄金中有如许孤独",
+            "description": "尽管守夜的人们已用古老的欢愉将她填满…※那已不是先人所望见的月亮",
+            "reward_level": 2,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 2032007,
+            "category": "通往群星的轨道",
+            "name": "致以欢笑的人",
+            "description": "完成瞬息欢愉的「Jump时刻」，你们的演出值得一场盛大的谢幕",
+            "reward_level": 3,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 2032008,
+            "category": "通往群星的轨道",
+            "name": "浣熊球",
+            "description": "启动旋转小蛋糕，为点星船加足马力",
+            "reward_level": 2,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 2032009,
+            "category": "通往群星的轨道",
+            "name": "点心向前冲！",
+            "description": "点星船，启动！全速前进！",
+            "reward_level": 2,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 3032001,
+            "category": "战意奔涌",
+            "name": "无毒无害，不可食用",
+            "description": "在与「渊兽原体」的战斗中，「渊兽原体」施放【原初的圣餐】后，我方没有目标陷入【麻痹】",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 3032002,
+            "category": "战意奔涌",
+            "name": "二维马力，八大神力",
+            "description": "星神★阿哈施放终结技后，在【欢愉万相】状态结束前累计获得至少8点【愿力】。",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 3032003,
+            "category": "战意奔涌",
+            "name": "三令吾神",
+            "description": "单场战斗中，除星神★阿哈外的3名我方角色都成为过【「欢愉」令使】，并分别通过回合开始效果为星神★阿哈提供1点【愿力】。※您理解了吗？「三令吾神」与「三令五申」谐音，令人忍俊不禁",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 3032004,
+            "category": "战意奔涌",
+            "name": "阿哈对于转生异世界一向是无所谓的",
+            "description": "使用星神★阿哈在迷宫中触发待机表演时，被不小心当成减速带",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 3032005,
+            "category": "战意奔涌",
+            "name": "完美的脱逃魔术",
+            "description": "在与「贪欢的神颅」第一张脸的对战中，在四只「命运的大手」出现时，只消灭一只手就成功解救被抓走的角色",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 3032006,
+            "category": "战意奔涌",
+            "name": "为幸运女神扣动扳机",
+            "description": "在与「贪欢的神颅」第二张脸的对战中，连续射击，打出第四枪",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 3032007,
+            "category": "战意奔涌",
+            "name": "笑容的正统性证明",
+            "description": "在与【「哲学的胎儿」疯狂】的对战中，在笑点占据优势的情况下将其击败",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 8032001,
+            "category": "与你同行的回忆",
+            "name": "我与你与我周旋久",
+            "description": "假作真时真亦假，大变活人是阿哈※阿哈只是个名字，一个代号，你可以叫阿哈，我也可以叫阿哈，他们都可以，把这个代号拿掉之后呢？阿哈又是谁——答案，在下个魔术揭晓。",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 8032002,
+            "category": "与你同行的回忆",
+            "name": "幽灵定格",
+            "description": "「穿过幕布，寻回宝藏」※将你的肖像留在点星船的画廊里",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 8032003,
+            "category": "与你同行的回忆",
+            "name": "自然选择",
+            "description": "与点星船上的糖果动力阀交互",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 8032004,
+            "category": "与你同行的回忆",
+            "name": "将来完成进行时",
+            "description": "大地的浮脂，何尝不是欢愉的养料？※「如果爱书之人从来都不尝试写书，那未免有点叶公好龙。」",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 8032005,
+            "category": "与你同行的回忆",
+            "name": "契诃夫之枪",
+            "description": "如果序幕时舞台上就挂着一把枪…※「那在故事第六幕时这把枪必须开火。」",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 8032006,
+            "category": "与你同行的回忆",
+            "name": "慈自多败己",
+            "description": "花火又发火花大火了？※「爱你老己，明天见」",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 8032007,
+            "category": "与你同行的回忆",
+            "name": "二威玛传奇",
+            "description": "接手虚照留下的甜品店※据说顾客们到店就唱：「二威玛哦，二威玛，有了你生活美好没烦恼~」",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 8032008,
+            "category": "与你同行的回忆",
+            "name": "食几只灵？",
+            "description": "第一次做出特殊甜品※我们承诺，本店没有任何一只尘灵受到伤害",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 8032009,
+            "category": "与你同行的回忆",
+            "name": "落跑甜心",
+            "description": "在刃帮忙的时候扔掉一次甜品※也对，谁说垃圾桶不能吃大餐",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 8032010,
+            "category": "与你同行的回忆",
+            "name": "我赢了！第一部完！",
+            "description": "完成第四幕剧情。※这就是我的逃稿路线^^！",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032001,
+            "category": "众秘探奇",
+            "name": "金色传说的崇高客体",
+            "description": "集齐《星轨之兔》的奖励卡片※「明月装饰了你的窗子，你装饰了别人的梦。」",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032002,
+            "category": "众秘探奇",
+            "name": "幻想尘灵传",
+            "description": "在二相乐园和千星城累计召集220个无名尘灵※「词句已成血肉。」",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032003,
+            "category": "众秘探奇",
+            "name": "全明星阵容解锁",
+            "description": "在瞬息欢愉的「Jump时刻」中，触碰演职员表中所有的名字",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032004,
+            "category": "众秘探奇",
+            "name": "星星的轨道如命运的缠结",
+            "description": "你，要来点晕车药吗？",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032005,
+            "category": "众秘探奇",
+            "name": "脸上的门，口中的灯",
+            "description": "打开秘密房间的灯和隐藏通道",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032006,
+            "category": "众秘探奇",
+            "name": "水下八关",
+            "description": "从点星船外围前往水下，找到前往搁浅风帆船的路",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032007,
+            "category": "众秘探奇",
+            "name": "一二级准备，放！",
+            "description": "把自己从点星船上发射出去※球笼车可真是个伟大的发明",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032008,
+            "category": "众秘探奇",
+            "name": "蛋糕不是个谎言",
+            "description": "在点星船演奏奇异乐章，找到一块「特别的点心」",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032009,
+            "category": "众秘探奇",
+            "name": "One Piece of cake",
+            "description": "完成点星船周遭风帆船的大秘宝挑战※当你凝视欢愉时，你和欢愉都笑得很开心",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032010,
+            "category": "众秘探奇",
+            "name": "乐园变奏：青蛙王子",
+            "description": "演奏奇异乐章，找到藏在点星船的迷之生物",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032011,
+            "category": "众秘探奇",
+            "name": "乐园变奏：兔子洞",
+            "description": "演奏奇异乐章，找到藏在瞬息欢愉的迷之生物",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032012,
+            "category": "众秘探奇",
+            "name": "献给肮脏与美丽的合唱",
+            "description": "在点星船和瞬息欢愉完成《浮脂记事》的所有玩法内容※「我的宝藏并不在幻想世界，不是吗？」",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032013,
+            "category": "众秘探奇",
+            "name": "偶像破坏运动",
+            "description": "数次攻击伟大的乐子神的立牌，哎，阿哈真没面子",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032014,
+            "category": "众秘探奇",
+            "name": "在世界尽头尽情Jump",
+            "description": "完成瞬息欢愉所有的「二次元JUMP！」",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032015,
+            "category": "众秘探奇",
+            "name": "乐园变奏：柳林风声",
+            "description": "在找到所有的迷之生物后，和奇怪的尘灵灵见面",
+            "reward_level": 2,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032016,
+            "category": "众秘探奇",
+            "name": "寻找红心女王",
+            "description": "在点星船「二次元JUMP！」的猜牌游戏中，选中正确的卡牌",
+            "reward_level": 1,
+            "game_version": "4.7"
+          },
+          {
+            "game_id": "HSR",
+            "achievement_id": 9032017,
+            "category": "众秘探奇",
+            "name": "别眨眼，会错过奇迹",
+            "description": "在点星船「二次元JUMP！」的超困难猜牌游戏中，选中正确的卡牌",
+            "reward_level": 1,
+            "game_version": "4.7"
+          }
+        ]
+      }
+    ]
+  }
+}
