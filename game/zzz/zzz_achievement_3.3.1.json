@@ -1,0 +1,39 @@
+{
+  "name": "zzz_achievement_3.3.1",
+  "type": "data",
+  "depends": [
+    "zzz_achievement_3.3"
+  ],
+  "payload": {
+    "operations": [
+      {
+        "action": "update",
+        "table": "achievement",
+        "values": [
+          {
+            "target": {
+              "game_id": "ZZZ",
+              "achievement_id": 4006032
+            },
+            "description": "在「雾月诡案」中，完成科洛和阿跛的全部委托。"
+          }
+        ]
+      },
+      {
+        "action": "insert",
+        "table": "achievement",
+        "values": [
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 4006035,
+            "category": "罗斯凯利法",
+            "name": "「这很简单，亲爱的阿跛」",
+            "description": "在「鸦羽档案簿」中，完成科洛和阿跛的全部委托。",
+            "reward_level": 1,
+            "game_version": "3.3"
+          }
+        ]
+      }
+    ]
+  }
+}
