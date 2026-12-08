@@ -1,0 +1,299 @@
+{
+  "name": "zzz_achievement_3.4",
+  "type": "data",
+  "depends": [
+    "zzz_achievement_3.3"
+  ],
+  "payload": {
+    "operations": [
+      {
+        "action": "update",
+        "table": "game_info",
+        "values": [
+          {
+            "target": {
+              "game_id": "ZZZ"
+            },
+            "game_version": "3.4"
+          }
+        ]
+      },
+      {
+        "action": "insert",
+        "table": "achievement",
+        "values": [
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 1005040,
+            "category": "法厄同纪事",
+            "name": "逐日之人轻唱黎明",
+            "description": "完成法厄同纪事「长日终尽」。",
+            "reward_level": 3,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 3003057,
+            "category": "勘域探境",
+            "name": "全收集玩家",
+            "description": "对[破碎布亚斯特]的探索进度达到100%。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 3003058,
+            "category": "勘域探境",
+            "name": "隔墙有…",
+            "description": "破译[破碎布亚斯特]的绘本残页。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 1004080,
+            "category": "代理人信赖",
+            "name": "真正的艾尔妲",
+            "description": "艾尔妲对绳匠的信赖达到4阶。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 1004081,
+            "category": "代理人信赖",
+            "name": "是，林德薇恩大人！",
+            "description": "林德薇恩对绳匠的信赖达到4阶。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 1004082,
+            "category": "代理人信赖",
+            "name": "不愧是你，德蕾琪娜！",
+            "description": "德蕾琪娜对绳匠的信赖达到4阶。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 1004083,
+            "category": "代理人信赖",
+            "name": "来自银河的律动",
+            "description": "知更鸟与绳匠确立合作。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 1004084,
+            "category": "代理人信赖",
+            "name": "与星核猎手同行",
+            "description": "卡芙卡与绳匠确立合作。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2003032,
+            "category": "敌对目标",
+            "name": "解刃而迎",
+            "description": "与[新生之结·无名容盏]作战时，通过[招架支援]破坏场上所有的[始主祭剑]。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2003033,
+            "category": "敌对目标",
+            "name": "禁止混用同事装备",
+            "description": "通过[招架支援]将双持武器的[复写体·以太异体·特里薇亚]的左手武器击落。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2003034,
+            "category": "敌对目标",
+            "name": "本次言灵无效",
+            "description": "与[多佩冈亚·卡芙卡]作战时，通过[招架支援]与[闪避反击]，成功应对一次言灵术的四段攻击。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 1008074,
+            "category": "际会之时",
+            "name": "「不存在的明星」",
+            "description": "在「戏梦不知归处」中，完成全部剧情委托。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 1008075,
+            "category": "际会之时",
+            "name": "超绝演技派",
+            "description": "在「光影定格」的「镜头补拍」中，至少获得一次S+评级。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 1008076,
+            "category": "际会之时",
+            "name": "从不用替身",
+            "description": "在「银幕预演」的困难模式中，所有关卡获得S评级。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 1008077,
+            "category": "际会之时",
+            "name": "金牌场务",
+            "description": "兑换「片场花絮」的全部内容。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 4005007,
+            "category": "索恩区",
+            "name": "跨寰宇合作",
+            "description": "为知更鸟和耀嘉音拍摄合照。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 1009027,
+            "category": "绳网热议",
+            "name": "爱狗人士",
+            "description": "在绳网回复帖子「还记得那些年陪你看电影的猎犬吗？」。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2006029,
+            "category": "迷宫诡域",
+            "name": "根本没有这种邦布",
+            "description": "成功带出全部代理人邦布玩偶。",
+            "reward_level": 2,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2006030,
+            "category": "迷宫诡域",
+            "name": "数字金矿",
+            "description": "将解算中心提升至等级4。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2006031,
+            "category": "迷宫诡域",
+            "name": "一星好市民",
+            "description": "在警戒等级达到一级以上时成功撤离黑水基地。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2006032,
+            "category": "迷宫诡域",
+            "name": "妙手空空",
+            "description": "在即将被EMP封锁的区域内，搜索容器并获得物资。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2006033,
+            "category": "迷宫诡域",
+            "name": "空洞马拉松",
+            "description": "在拉力模式的调查中，成功穿越一次跨区裂隙。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2006034,
+            "category": "迷宫诡域",
+            "name": "对空部，开门！",
+            "description": "使用[异体技·破障]击破1次恶噪迷障，打开被封锁的门。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2006035,
+            "category": "迷宫诡域",
+            "name": "给你机会你不中用啊",
+            "description": "在猎犬对决事件中，成功击败一次猎犬·乌利迪姆。",
+            "reward_level": 2,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 2006036,
+            "category": "迷宫诡域",
+            "name": "到达迷宫最高层",
+            "description": "首次进入黑水基地的顶层庄园区。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 4006036,
+            "category": "罗斯凯利法",
+            "name": "邦布王子，明天见",
+            "description": "集齐像素童话中缺失的所有绘本，并完成卡布卡的全部委托。",
+            "reward_level": 3,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 4006037,
+            "category": "罗斯凯利法",
+            "name": "布生如棋",
+            "description": "完成委托「最好的对手，最棒的伙伴」。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 4006038,
+            "category": "罗斯凯利法",
+            "name": "下雨了，不止天空",
+            "description": "完成委托『「我希望那是雨天」』。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 4006039,
+            "category": "罗斯凯利法",
+            "name": "是谁家的小猫咪呀？",
+            "description": "琥珀馆负一层的花园中偶遇神秘的小猫。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          },
+          {
+            "game_id": "ZZZ",
+            "achievement_id": 4006040,
+            "category": "罗斯凯利法",
+            "name": "看呐，种子已经开花了",
+            "description": "调查「塔顶密室」的雕像。",
+            "reward_level": 1,
+            "game_version": "3.4"
+          }
+        ]
+      }
+    ]
+  }
+}
